@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0239-sliding-window-maximum) |
+| [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
 ## Queue
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0148-sort-list) |
 | [0876-middle-of-the-linked-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0876-middle-of-the-linked-list) |
+| [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -59,4 +61,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0148-sort-list) |
+## String
+|  |
+| ------- |
+| [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
+## Binary Search
+|  |
+| ------- |
+| [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
 <!---LeetCode Topics End-->
