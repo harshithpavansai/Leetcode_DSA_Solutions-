@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0239-sliding-window-maximum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0641-design-circular-deque](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0641-design-circular-deque) |
 | [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
 ## Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0239-sliding-window-maximum) |
+| [0641-design-circular-deque](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0641-design-circular-deque) |
 ## Sliding Window
 |  |
 | ------- |
@@ -34,12 +36,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0206-reverse-linked-list) |
+| [0641-design-circular-deque](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0155-min-stack) |
+| [0641-design-circular-deque](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0641-design-circular-deque) |
 | [0707-design-linked-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0707-design-linked-list) |
 ## Recursion
 |  |
