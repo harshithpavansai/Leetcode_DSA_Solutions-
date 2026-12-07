@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Binary Search
 |  |
 | ------- |
@@ -86,4 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0155-min-stack) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
