@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0641-design-circular-deque](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0641-design-circular-deque) |
 | [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
+| [2256-minimum-average-difference](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2256-minimum-average-difference) |
 ## Queue
 |  |
 | ------- |
@@ -95,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
