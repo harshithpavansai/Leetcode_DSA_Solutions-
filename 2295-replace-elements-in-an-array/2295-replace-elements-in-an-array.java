@@ -12,7 +12,7 @@ class Solution {
             int index = map.get(op[i][0]);
             nums[index] = op[i][1];
 
-            map.remove(op[i][0]);
+            // map.remove(op[i][0]);
             map.put(op[i][1],index);
         }
         // for(int i=0;i<op.length;i++){
