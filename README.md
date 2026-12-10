@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0070-climbing-stairs) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
@@ -109,4 +110,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2295-replace-elements-in-an-array) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
