@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0641-design-circular-deque) |
 | [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
 | [2256-minimum-average-difference](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2295-replace-elements-in-an-array) |
 ## Queue
 |  |
 | ------- |
@@ -100,4 +101,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2256-minimum-average-difference) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2295-replace-elements-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
