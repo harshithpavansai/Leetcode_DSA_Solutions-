@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
 | [2256-minimum-average-difference](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0148-sort-list) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Merge Sort
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0070-climbing-stairs) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Memoization
 |  |
 | ------- |
