@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0239-sliding-window-maximum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0641-design-circular-deque](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0641-design-circular-deque) |
+| [0740-delete-and-earn](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0746-min-cost-climbing-stairs) |
 | [1898-maximum-number-of-removable-characters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/1898-maximum-number-of-removable-characters) |
 | [2256-minimum-average-difference](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2256-minimum-average-difference) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0198-house-robber) |
+| [0740-delete-and-earn](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0746-min-cost-climbing-stairs) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0740-delete-and-earn](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/0740-delete-and-earn) |
 | [2295-replace-elements-in-an-array](https://github.com/harshithpavansai/Leetcode_DSA_Solutions-/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
